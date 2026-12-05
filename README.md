@@ -6,7 +6,6 @@ Estudiante: Renato Pomeri · Docente: José Molina.
 Basado en el repositorio del docente [`worktechcode/eft_microcredito_defi`](https://github.com/worktechcode/eft_microcredito_defi):
 se completaron los 13 TODOs y se agregaron mejoras de seguridad con un oráculo de precios.
 
-> ⚠️ Proyecto académico. Solo red de pruebas **Sepolia**. No envíe fondos reales.
 
 ## Qué hace
 
